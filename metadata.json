@@ -1,0 +1,6 @@
+{
+  "name": "Mall Price Predictor",
+  "description": "Click any shop in a retro pixel-art multi-floor mall to predict item prices, 12-week trends, and compare stores using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
